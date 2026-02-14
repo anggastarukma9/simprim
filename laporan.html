@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Laporan Medis - SIMKES PRIMA</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>body { font-family: 'Inter', sans-serif; }</style>
+</head>
+<body class="bg-[#F4F7FE] flex min-h-screen">
+
+    <aside class="w-64 bg-[#2196F3] flex flex-col text-white fixed h-full shadow-lg z-50">
+        <div class="p-6">
+            <p class="text-[10px] opacity-80 leading-tight">Sekarang sedang berada di halaman Laporan Medis</p>
+        </div>
+
+        <nav class="flex-1 px-4 space-y-1">
+            <a href="dashboard.html" class="flex items-center space-x-3 p-3 hover:bg-white/10 rounded-lg transition duration-200">
+                <i class="fas fa-th-large w-6 text-center text-lg"></i>
+                <span>Dashboard</span>
+            </a>
+            <a href="data_pasien.html" class="flex items-center space-x-3 p-3 hover:bg-white/10 rounded-lg transition duration-200">
+                <i class="fas fa-user-plus w-6 text-center text-lg"></i>
+                <span>Data Pasien</span>
+            </a>
+            <a href="kunjungan.html" class="flex items-center space-x-3 p-3 hover:bg-white/10 rounded-lg transition duration-200">
+                <i class="fas fa-calendar-alt w-6 text-center text-lg"></i>
+                <span>Kunjungan</span>
+            </a>
+            <a href="rekam_medis.html" class="flex items-center space-x-3 p-3 hover:bg-white/10 rounded-lg transition duration-200">
+                <i class="fas fa-file-medical w-6 text-center text-lg"></i>
+                <span>Rekam Medis</span>
+            </a>
+            <a href="laporan.html" class="flex items-center space-x-3 p-3 bg-white/20 rounded-lg shadow-sm border border-white/10">
+                <i class="fas fa-users w-6 text-center text-lg"></i>
+                <span class="font-bold">Laporan</span>
+            </a>
+            <a href="manajemen_user.html" class="flex items-center space-x-3 p-3 hover:bg-white/10 rounded-lg transition duration-200">
+                <i class="fas fa-user-cog w-6 text-center text-lg"></i>
+                <span>Manajemen USER</span>
+            </a>
+        </nav>
+
+        <div class="p-6 mt-auto">
+            <a href="login.html" class="w-full bg-[#1E88E5] flex items-center justify-center space-x-2 py-2 rounded-lg hover:bg-red-600 transition shadow-md border border-white/10 uppercase text-xs font-bold">
+                <i class="fas fa-power-off"></i> <span>Logout</span>
+            </a>
+        </div>
+    </aside>
+
+    <main class="ml-64 flex-1">
+        <header class="bg-white p-4 flex justify-end items-center border-b shadow-sm px-10 sticky top-0 z-40">
+            <div class="text-right mr-4 leading-tight">
+                <p class="text-[11px] font-bold text-gray-700 uppercase">Admin Sistem</p>
+                <p class="text-[10px] text-gray-400 font-semibold text-right">10 Februari 2026</p>
+            </div>
+            <div class="w-10 h-10 bg-black rounded-full flex items-center justify-center text-white ring-2 ring-gray-100 overflow-hidden text-sm">
+                <i class="fas fa-user"></i>
+            </div>
+        </header>
+
+        <div class="p-10">
+            <div class="bg-white p-6 rounded-lg shadow-sm border border-gray-200 mb-12">
+                <h1 class="text-xl font-bold text-gray-800 tracking-tight">Laporan Medis</h1>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 max-w-6xl mx-auto">
+                
+                <div class="bg-white p-8 rounded-2xl shadow-lg border border-gray-100 flex flex-col items-center text-center">
+                    <div class="mb-6 h-32 flex items-center justify-center">
+                        <i class="fas fa-calendar-check text-6xl text-purple-500"></i>
+                    </div>
+                    <h2 class="text-xl font-black text-gray-800 mb-2">Laporan Kunjungan</h2>
+                    <p class="text-xs text-gray-400 font-medium mb-8">Laporan Data<br>Kunjungan Pasien</p>
+                    <button class="w-full bg-[#2196F3] text-white py-2 rounded-lg font-bold text-sm shadow-md hover:bg-blue-600 transition">Lihat Laporan</button>
+                </div>
+
+                <div class="bg-white p-8 rounded-2xl shadow-lg border border-gray-100 flex flex-col items-center text-center">
+                    <div class="mb-6 h-32 flex items-center justify-center">
+                        <i class="fas fa-file-waveform text-6xl text-orange-400"></i>
+                    </div>
+                    <h2 class="text-xl font-black text-gray-800 mb-2">Laporan Diagnosa</h2>
+                    <p class="text-xs text-gray-400 font-medium mb-8">Laporan Data<br>Diagnosa Pasien</p>
+                    <button class="w-full bg-[#2196F3] text-white py-2 rounded-lg font-bold text-sm shadow-md hover:bg-blue-600 transition">Lihat Laporan</button>
+                </div>
+
+                <div class="bg-white p-8 rounded-2xl shadow-lg border border-gray-100 flex flex-col items-center text-center">
+                    <div class="mb-6 h-32 flex items-center justify-center">
+                        <i class="fas fa-hospital-user text-6xl text-teal-400"></i>
+                    </div>
+                    <h2 class="text-xl font-black text-gray-800 mb-2">Laporan Pasien</h2>
+                    <p class="text-xs text-gray-400 font-medium mb-8">Laporan Data<br>Keseluruhan Pasien</p>
+                    <button class="w-full bg-[#2196F3] text-white py-2 rounded-lg font-bold text-sm shadow-md hover:bg-blue-600 transition">Lihat Laporan</button>
+                </div>
+
+            </div>
+        </div>
+    </main>
+
+</body>
+</html>
